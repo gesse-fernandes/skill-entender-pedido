@@ -18,7 +18,7 @@ O **Kit Dev com IA** tem duas skills completas:
 - **Dev no trabalho:** aprende o padrão do projeto, confere se o card já tem dono, faz a mudança mínima, deixa a PR pronta e escreve o roteiro do QA. Nunca diz "testado" para o que não rodou.
 - **Dev iniciante:** diagramas, explicar um projeto que já existe, currículo sem inventar nada e treino de entrevista.
 
-Kit completo: link em breve.
+Kit completo (R$ 37, garantia de 7 dias): https://pay.hotmart.com/F108819990N
 
 ## Licença
 
